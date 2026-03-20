@@ -25,14 +25,14 @@ export default function AboutPage() {
 
   const team = lang === "ka"
     ? [
-        { name: "ლევან მეტრეველი", role: "დამფუძნებელი & CEO", initials: "ლმ" },
-        { name: "ანა გიორგაძე", role: "აკადემიური დირექტორი", initials: "აგ" },
-        { name: "დავით ჩიქოვანი", role: "ტექნოლოგიების ხელმძღვანელი", initials: "დჩ" },
+        { name: "ვახო კოდუა", role: "დამფუძნებელი & CEO", initials: "ვკ" },
+        { name: "ვახო კოდუა", role: "აკადემიური დირექტორი", initials: "ვკ" },
+        { name: "ვახო კოდუა", role: "ტექნოლოგიების ხელმძღვანელი", initials: "ვკ" },
       ]
     : [
-        { name: "Levan Metreveli", role: "Founder & CEO", initials: "LM" },
-        { name: "Ana Giorgadze", role: "Academic Director", initials: "AG" },
-        { name: "Davit Chikovani", role: "Head of Technology", initials: "DC" },
+        { name: "Vakho Kodua", role: "Founder & CEO", initials: "VK" },
+        { name: "Vakho Kodua", role: "Academic Director", initials: "VK" },
+        { name: "Vakho Kodua", role: "Head of Technology", initials: "VK" },
       ];
 
   return (
@@ -44,8 +44,8 @@ export default function AboutPage() {
             <h1 className="text-4xl md:text-5xl font-black mb-6">{t("about", "title")}</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               {lang === "ka"
-                ? "UpSkill Academy დაარსდა 2023 წელს თბილისში, მიზნით — ქართველ ახალგაზრდებს მისცეს ციფრული უნარები და შესაძლებლობა, დაიწყონ კარიერა ტექნოლოგიების სფეროში. ჩვენ გვწამს, რომ განათლება უნდა იყოს პრაქტიკული, ხელმისაწვდომი და შედეგზე ორიენტირებული."
-                : "UpSkill Academy was founded in 2023 in Tbilisi with the goal of giving Georgian youth digital skills and the opportunity to start careers in tech. We believe education should be practical, accessible, and results-driven."}
+                ? "UpSkill Academy დაარსდა 2026 წელს თბილისში, მიზნით — ქართველ ახალგაზრდებს მისცეს ციფრული უნარები და შესაძლებლობა, დაიწყონ კარიერა ტექნოლოგიების სფეროში. ჩვენ გვწამს, რომ განათლება უნდა იყოს პრაქტიკული, ხელმისაწვდომი და შედეგზე ორიენტირებული."
+                : "UpSkill Academy was founded in 2026 in Tbilisi with the goal of giving Georgian youth digital skills and the opportunity to start careers in tech. We believe education should be practical, accessible, and results-driven."}
             </p>
           </div>
         </ScrollReveal>

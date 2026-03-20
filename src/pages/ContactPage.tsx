@@ -58,7 +58,7 @@ export default function ContactPage() {
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
                 className={`${inputClass} h-auto py-3 resize-none`}
               />
-              <Button variant="gradient" size="lg" type="submit" className="w-full">
+              <Button variant="gradient" size="lg" type="submit" className="w-full h-10">
                 <Send className="w-4 h-4" /> {t("contact", "send")}
               </Button>
             </form>

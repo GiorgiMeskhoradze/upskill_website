@@ -74,11 +74,11 @@ export default function HomePage() {
   ];
 
   const testimonials = lang === "ka" ? [
-    { name: "ნინო ჩხეიძე", role: "ვებ დეველოპერი", text: "UpSkill-მა ცხოვრება შემიცვალა. 4 თვეში დამწყებიდან დეველოპერამდე მივედი." },
+    { name: "გიორგი მესხორაძე", role: "ვებ დეველოპერი", text: "UpSkill-მა ცხოვრება შემიცვალა. 4 თვეში დამწყებიდან დეველოპერამდე მივედი." },
     { name: "გიორგი ბაქრაძე", role: "UI/UX დიზაინერი", text: "პრაქტიკული მიდგომა და მენტორების მხარდაჭერა შესანიშნავი იყო." },
     { name: "მარიამ კვარაცხელია", role: "მარკეტინგის სპეციალისტი", text: "კურსის დასრულების შემდეგ მაშინვე ვიპოვე სამსახური." },
   ] : [
-    { name: "Nino Chkheidze", role: "Web Developer", text: "UpSkill changed my life. In 4 months I went from beginner to developer." },
+    { name: "Giorgi Meskhoradze", role: "Web Developer", text: "UpSkill changed my life. In 4 months I went from beginner to developer." },
     { name: "Giorgi Bakradze", role: "UI/UX Designer", text: "The practical approach and mentor support were outstanding." },
     { name: "Mariam Kvaratskhelia", role: "Marketing Specialist", text: "I found a job immediately after completing the course." },
   ];
@@ -136,12 +136,12 @@ export default function HomePage() {
             transition={{ duration: 0.6, delay: 0.35 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <Button variant="gradient" size="lg" asChild>
+            <Button variant="gradient" size="lg" asChild className="h-10">
               <Link to="/enroll">
                 {t("hero", "cta")} <ArrowRight className="w-5 h-5" />
               </Link>
             </Button>
-            <Button variant="outline" size="lg" asChild>
+            <Button variant="outline" size="lg" asChild className="h-10">
               <Link to="/courses">{t("hero", "explore")}</Link>
             </Button>
           </motion.div>
@@ -183,7 +183,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <Button variant="outline" size="lg" asChild>
+            <Button variant="outline" size="lg" asChild className="h-10">
               <Link to="/courses">
                 {t("courses", "viewAll")} <ArrowRight className="w-4 h-4" />
               </Link>
@@ -284,7 +284,7 @@ export default function HomePage() {
               </p>
               <Button
                 size="lg"
-                className="bg-background text-foreground hover:bg-background/90 shadow-lg"
+                className="bg-background text-foreground hover:bg-background/90 shadow-lg h-10"
                 asChild
               >
                 <Link to="/enroll">
